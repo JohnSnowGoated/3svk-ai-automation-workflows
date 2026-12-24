@@ -1,0 +1,5 @@
+master_id,contact_name,normalized_email,company_name,root_domain,company_domain_key,org_type,tier,status,added_at
+M-1001,Ananya Deshmukh,ananya.deshmukh@vidyasetu.ac.in,VidyaSetu Institute of Technology,vidyasetu.ac.in,vidyasetu.ac.in::vidyasetu-institute-of-technology,college_partner,Partner_Referral,ACTIVE,2026-12-01
+M-1002,Vikram Nair,vikram@flowforge.io,FlowForge SaaS Pvt Ltd,flowforge.io,flowforge.io::flowforge-saas,saas,Workflow_Audit,ACTIVE,2026-12-03
+M-1003,Rohan Kulkarni,rohan@skillbridge.co.in,SkillBridge Training Labs,skillbridge.co.in,skillbridge.co.in::skillbridge-training-labs,training_sponsor,Workshop_Sponsor,ACTIVE,2026-12-05
+M-1004,Meera Iyer,meera@cloudkriya.in,CloudKriya Systems,cloudkriya.in,cloudkriya.in::cloudkriya-systems,msme,Workflow_Audit,ACTIVE,2026-12-09

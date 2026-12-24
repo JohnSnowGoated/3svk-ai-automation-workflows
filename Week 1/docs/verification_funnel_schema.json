@@ -1,0 +1,104 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "3SVK Decoupled Verification Funnel Event Schema (PII-Free Boundary)",
+  "description": "Defines the strict contract separating internal B2B lead/partner records from the public certificates.json verification portal. Zero PII is permitted across this boundary.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "funnel_event_id",
+    "partner_ref_token",
+    "program_track",
+    "org_category",
+    "tier",
+    "fit_score_band",
+    "source_channel",
+    "certificate_schema_version",
+    "pii_redacted",
+    "event_date",
+    "verification_portal_ref"
+  ],
+  "properties": {
+    "funnel_event_id": {
+      "type": "string",
+      "pattern": "^FNL-[0-9]{8}-[A-F0-9]{10}$",
+      "description": "Salted SHA-256 derived identifier for a single funnel event."
+    },
+    "partner_ref_token": {
+      "type": "string",
+      "pattern": "^PTR-[A-F0-9]{12}$",
+      "description": "Irreversible salted SHA-256 token representing a partner/sponsor org without exposing domain or email."
+    },
+    "program_track": {
+      "type": "string",
+      "enum": [
+        "SPONSOR_LAB_TRACK",
+        "PARTNER_COHORT_REFERRAL",
+        "B2B_WORKFLOW_AUDIT",
+        "ECOSYSTEM_NEWSLETTER",
+        "UNASSIGNED"
+      ]
+    },
+    "org_category": {
+      "type": "string",
+      "enum": [
+        "training_sponsor",
+        "college_partner",
+        "edtech",
+        "saas",
+        "msme",
+        "agency",
+        "startup",
+        "community",
+        "other"
+      ]
+    },
+    "tier": {
+      "type": "string",
+      "enum": [
+        "Workshop_Sponsor",
+        "Partner_Referral",
+        "Workflow_Audit",
+        "Nurture_Queue",
+        "Low_Fit_Archive"
+      ]
+    },
+    "fit_score_band": {
+      "type": "string",
+      "enum": ["HIGH_80_100", "STRONG_60_79", "MID_38_59", "LOW_0_37"]
+    },
+    "source_channel": { "type": "string" },
+    "certificate_schema_version": { "type": "string", "const": "cert-v1.0-decoupled" },
+    "pii_redacted": { "type": "boolean", "const": true },
+    "event_date": { "type": "string", "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$" },
+    "verification_portal_ref": {
+      "type": "string",
+      "const": "DECOUPLED_TOKEN_ONLY_NOT_IN_CERTIFICATES_JSON"
+    }
+  },
+  "boundary_mapping_notes": {
+    "internal_crm_only_fields_never_exported": [
+      "contact_name",
+      "email",
+      "normalized_email",
+      "phone",
+      "company_name",
+      "root_domain",
+      "use_case_notes",
+      "score_breakdown_json"
+    ],
+    "public_certificates_json_relationship": "certificates.json stays strictly immutable and contains only approved certificate IDs, issue/verify metadata, and cohort fields. Partner/referral analytics join optionally via opaque PTR-xxxxxxxxxxxx tokens inside private analytics stores only."
+  },
+  "example_record": {
+    "funnel_event_id": "FNL-20261220-A1B2C3D4E5",
+    "partner_ref_token": "PTR-9F8E7D6C5B4A",
+    "program_track": "SPONSOR_LAB_TRACK",
+    "org_category": "training_sponsor",
+    "tier": "Workshop_Sponsor",
+    "fit_score_band": "HIGH_80_100",
+    "source_channel": "partner_form",
+    "certificate_schema_version": "cert-v1.0-decoupled",
+    "pii_redacted": true,
+    "event_date": "2026-12-20",
+    "verification_portal_ref": "DECOUPLED_TOKEN_ONLY_NOT_IN_CERTIFICATES_JSON"
+  }
+}

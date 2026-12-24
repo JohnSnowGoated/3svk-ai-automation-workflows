@@ -1,0 +1,21 @@
+lead_id,contact_name,email,company_name,website,org_type,team_size,automation_readiness,source_channel,use_case_notes,submitted_at
+SYN-01,"  priya   mehta  ","PRIYA.MEHTA@eduskillacademy.co.in ","  eduskill academy pvt ltd ",https://www.eduskillacademy.co.in/workshops?ref=b2b,training_sponsor,120,High,partner_form,Quarterly AI automation bootcamps and sponsor tracks,2026-12-18
+SYN-02,dr. rajesh verma,r.verma@deccanpoly.ac.in,deccan polytechnic college,deccanpoly.ac.in,college_partner,250,Medium,campus_referral,Campus internship & faculty workshop collaboration,2026-12-18
+SYN-03,kavya s.,Kavya@MetricPulse.ai,MetricPulse ai,https://app.metricpulse.ai/pricing,saas,45,High,web_audit_req,"Automating CRM lead triage via Zapier, Sheets, and webhook API",2026-12-18
+SYN-04,"  arjun patel",arjun@shreeexport.in,shree export house llp,www.shreeexport.in,msme,65,Medium,event_list,Replacing manual spreadsheet dispatch logs with Apps Script,2026-12-18
+SYN-05,sneha rao,sneha.rao@brightleap.edu.in,brightleap edtech,https://brightleap.edu.in,edtech,85,High,partner_form,Co-hosted student cohort verification funnel integration,2026-12-18
+SYN-06,sidharth jain,sidharth@opspilot.org.in,OpsPilot Labs,https://opspilot.org.in,corporate_training,180,High,sponsor_inquiry,Sponsoring technical AI workflow lab for engineering teams,2026-12-19
+SYN-07,neha kapoor,neha@brightflow.co.uk,brightflow digital agency,https://brightflow.co.uk,agency,28,High,web_audit_req,"Client onboarding automation with Make, n8n and API sync",2026-12-19
+SYN-08,amit sharma,amit.sharma@gmail.com,kaveri robotics llp,https://kaverirobotics.in,startup,18,Medium,inbound_form,Small team exploring automated QA reporting workflow,2026-12-19
+SYN-09,farah khan,farah@openlearn.org,OpenLearn Developer Community,https://openlearn.org,community,12,Medium,community_ref,Partner referral program for weekend AI automation clinics,2026-12-19
+SYN-10,dev r.,dev@localprintshop.in,local print shop,localprintshop.in,other,3,Low,inbound_form,General inquiry,2026-12-19
+SYN-11,tanya bose,tanya@nimbleops.tech,nimbleops,https://nimbleops.tech,startup,7,Low,inbound_form,Exploring lightweight documentation later,2026-12-19
+SYN-12,Ananya Deshmukh,"  ANANYA.DESHMUKH@vidyasetu.ac.in ",VidyaSetu Institute of Technology,https://vidyasetu.ac.in,college_partner,300,High,campus_referral,Duplicate email vs Leads_Master (case/space variation),2026-12-19
+SYN-13,Suresh Menon,suresh.menon@flowforge.io,FlowForge SaaS Pvt Ltd,https://flowforge.io,saas,60,High,web_audit_req,Second contact matching master company+domain key,2026-12-19
+SYN-14,Meera Iyer,meera@cloudkriya.in,CloudKriya Ventures Renamed,https://cloudkriya.in,msme,50,Medium,inbound_form,"Conflict: same email as master, different company name",2026-12-19
+SYN-15,Karan Gill,karan@skillbridge.co.in,SkillBridge Enterprise Division,https://skillbridge.co.in,training_sponsor,90,High,sponsor_inquiry,"Conflict: same root domain as master, different company name",2026-12-19
+SYN-16,Priya M.,priya.mehta@eduskillacademy.co.in,EduSkill Academy Pvt Ltd,https://eduskillacademy.co.in,training_sponsor,120,High,partner_form,In-batch duplicate of SYN-01,2026-12-19
+SYN-17,ravi kumar,ravi.k99@yahoo.com,Freelance AI Consultant,,other,1,Medium,inbound_form,Free-mail with no corporate website provided,2026-12-19
+SYN-18,pooja nair,pooja.nair@@broken-domain,Vertex Analytics,https://vertexanalytics.in,saas,40,High,web_audit_req,Malformed email address edge case,2026-12-19
+SYN-19,manish gupta,,NovaStack Solutions,https://novastack.io,saas,35,Medium,inbound_form,Missing email field edge case,2026-12-19
+SYN-20,deepa reddy,deepa@reddyconsulting.in,"   ",https://reddyconsulting.in,agency,15,Medium,inbound_form,Missing company name edge case,2026-12-19
