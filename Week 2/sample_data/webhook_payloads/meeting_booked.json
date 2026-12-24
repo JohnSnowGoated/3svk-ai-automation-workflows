@@ -1,0 +1,9 @@
+{
+  "webhook_token": "<SET_IN_SCRIPT_PROPERTIES_WEBHOOK_SHARED_TOKEN>",
+  "event_id": "EVT-20261224-0002",
+  "event_type": "meeting_booked",
+  "source_lead_id": "SYN-03",
+  "partner_ref_token": "PTR-8B0FC912DCC8",
+  "channel": "calendar_booking",
+  "note": "Workflow audit scoping call scheduled (synthetic test event)."
+}

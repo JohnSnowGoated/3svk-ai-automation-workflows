@@ -1,0 +1,9 @@
+{
+  "webhook_token": "<SET_IN_SCRIPT_PROPERTIES_WEBHOOK_SHARED_TOKEN>",
+  "event_id": "EVT-20261224-0003",
+  "event_type": "bounce",
+  "source_lead_id": "SYN-04",
+  "partner_ref_token": "PTR-0C60BCA39D2C",
+  "bounce_reason": "550_mailbox_not_found_synthetic",
+  "note": "Hard bounce test payload."
+}

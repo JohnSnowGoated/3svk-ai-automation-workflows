@@ -1,0 +1,9 @@
+{
+  "webhook_token": "<SET_IN_SCRIPT_PROPERTIES_WEBHOOK_SHARED_TOKEN>",
+  "event_id": "EVT-20261224-0001",
+  "event_type": "partner_reply",
+  "source_lead_id": "SYN-01",
+  "partner_ref_token": "PTR-BB2BE0ECB9F4",
+  "channel": "email_reply",
+  "note": "Interested in co-hosting the 2-hour AI workflow lab in January."
+}
