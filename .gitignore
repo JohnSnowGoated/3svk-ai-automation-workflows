@@ -1,0 +1,16 @@
+# Local environment & secret files (never commit credentials)
+.env
+.env.*
+*.pem
+*.key
+.clasprc.json
+
+# Node / OS / editor noise
+node_modules/
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
+*.tmp
+.vscode/
+.idea/
